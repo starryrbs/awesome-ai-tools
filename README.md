@@ -720,6 +720,7 @@ Welcome to Awesome AI Tools! Dive into this curated list of AI tools, featuring 
 * [Super Annotate](https://iacommunidad.com/topic/2479/superannotate-streamline-ai-data-annotation-and-evaluation) - Platform for streamlining AI data annotation and evaluation workflows.
 * [SyroShop](https://iacommunidad.com/topic/2172/no-code-platform-for-creators-to-build-and-grow-their-business) - No-code platform for creators to build, sell, teach, and grow their business.
 * [TAIX](https://iacommunidad.com/topic/2324/taix-ai-powered-platform-for-gaming-and-streaming) - AI-powered platform for gaming and streaming content distribution and engagement.
+* [TestMu Embody](https://www.testmuai.com/embody/) - Agent sandbox where coding agents lease real phones, Macs and Linux desktops by the minute over MCP.
 * [Tilda Publishing](http://tilda.cc?utm_source=toolify) - No-code website builder for sites, stores, and blogs.
 * [Tile](https://iacommunidad.com/topic/2327/tile-ai-powered-no-code-mobile-app-builder) - AI-powered mobile app builder for iOS/Android without code.
 * [Tinybird](https://iacommunidad.com/topic/2162/tinybird-managed-clickhouse-for-real-time-analytics-apis) - Managed ClickHouse for AI-native developers to build real-time analytics APIs.
