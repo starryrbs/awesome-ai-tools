@@ -174,6 +174,7 @@ Welcome to Awesome AI Tools! Dive into this curated list of AI tools, featuring 
 * [Pylon](https://usepylon.com?utm_source=toolify) - Modern B2B support platform unifying ticketing, AI, knowledge base, and customer portal.
 * [Qwen Image-](https://iacommunidad.com/topic/2051/qwen-image-alibaba-s-open-source-ai-image-generator-for-marketing) - Alibaba's free open-source AI image generator excelling at text rendering for marketing visuals.
 * [RepediaAI](https://iacommunidad.com/topic/2523/repediaai-ai-powered-job-hunting-and-career-assistant) - AI assistant for job hunting, hiring, and career preparation.
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 * [Replika ai](https://iacommunidad.com/topic/2429/replika-ai-companion-for-emotional-support-and-companionship) - AI companion for emotional support and companionship.
 * [Resea AI](https://iacommunidad.com/topic/2107/ai-research-agent-for-academic-work) - AI research agent for academic research, writing, and analysis.
 * [Rewrait](https://rewrait.com?utm_source=toolify) - AI detector & writing assistant, better than Grammarly & QuillBot, with native app.
