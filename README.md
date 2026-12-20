@@ -898,6 +898,7 @@ Welcome to Awesome AI Tools! Dive into this curated list of AI tools, featuring 
 * [3 Things AI Tasks Tracker](https://apps.apple.com/us/app/3-things-ai-tasks-tracker/id6745344343?utm_source=toolify) - Minimalist AI task and habit tracker for focusing on 3 daily tasks and building habits.
 * [AI Agents Directory](https://iacommunidad.com/topic/2445/ai-agents-directory-discover-and-compare-ai-tools) - Comprehensive directory to discover, compare, and implement AI agent tools.
 * [AI Resume builder for Recruiters](https://iacommunidad.com/topic/2348/ai-resume-builder-for-recruiters-streamline-hiring-with-automated-formatting) - Reformat resumes into branded PDFs/Word docs in seconds. AI summaries, prompt-based edits, one-cl...
+* [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 * [AI TransPDF](https://iacommunidad.com/topic/2373/ai-transpdf-advanced-document-translation-tool) - AI document translation tool preserving format across various file types.
 * [AISheets.study](https://aisheets.study?utm_source=toolify) - AI tool for creating interactive worksheets, mind maps, and flashcards.
 * [API Hub](https://api-hub.org?utm_source=toolify) - Platform for APIs and MCP servers for traditional and AI applications.
