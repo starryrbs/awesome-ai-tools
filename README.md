@@ -1045,6 +1045,7 @@ Welcome to Awesome AI Tools! Dive into this curated list of AI tools, featuring 
 * [notigo.ai](https://notigo.ai?utm_source=toolify) - AI-powered tool for real-time meeting summaries, notes, and action items.
 * [scraps](https://iacommunidad.com/topic/2249/ai-native-sketchbook-for-creative-thinking-and-knowledge-management) - AI-native sketchbook for ideation, creative thinking, and personal knowledge base.
 * [y2doc](https://iacommunidad.com/topic/2295/y2doc-convert-youtube-videos-to-structured-documents-with-one-click) - Youtube-> structured doc, one click
+* [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no account or registration, uncensored models and abliterated routes; free MCP discovery and prepaid inference.
 
 ---
 
